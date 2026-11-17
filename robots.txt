@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://restorationkilleen.com/sitemap.xml
